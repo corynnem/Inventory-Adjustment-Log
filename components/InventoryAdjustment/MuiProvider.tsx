@@ -24,10 +24,13 @@ const theme = createTheme({
     MuiButton: {
       styleOverrides: {
         root: { textTransform: "none", fontWeight: 500, letterSpacing: "0.01em" },
-        containedPrimary: {
-          backgroundColor: "#1a1a18",
-          "&:hover": { backgroundColor: "#333330" },
-        },
+        contained: ({ ownerState, theme }) => ({
+          ...(ownerState.color === 'primary' && {
+            // Add your styles for contained primary button here
+            backgroundColor: "#1a1a18",
+            "&:hover": { backgroundColor: "#333330" },
+          }),
+        }),
       },
     },
     MuiOutlinedInput: {

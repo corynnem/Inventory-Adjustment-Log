@@ -12,7 +12,7 @@ import AddIcon from "@mui/icons-material/Add";
 import RemoveIcon from "@mui/icons-material/Remove";
 import Paper from "@mui/material/Paper";
 import Divider from "@mui/material/Divider";
-import { PRODUCTS, REASON_OPTIONS, type Reason, type Product } from "@/data/products";
+import { REASON_OPTIONS, type Reason, type Product } from "@/data/products";
 import type { AdjustmentRow } from "@/types";
 import ProductAutocomplete from "./ProductAutocomplete";
 
