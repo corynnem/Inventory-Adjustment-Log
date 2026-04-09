@@ -20,3 +20,26 @@ export enum Tabs {
   BulkAdjustment = 'bulkAdjustment',
   SKUBuilder = 'skuBuilder'
 }
+
+export interface BulkAdjustmentRow {
+  line: string;
+  item: string;
+  breakdown: string;
+  location: string;
+  adjustQtyBy: number;
+  newQuantity: number;
+}
+ 
+export interface NetsuiteRow {
+  "Internal Id": string;
+  "Tran Date": string;
+  "Tran Id": string;
+  "Inventory Adjustment Reason": string;
+  "Adjustment Account": string;
+  "Line": string;
+  "Item": string;
+  "Breakdown": string;
+  "Location": string;
+  "Adjust Qty By": number;
+  "New Quantity": number;
+}

@@ -7,8 +7,8 @@ import Snackbar from "@mui/material/Snackbar";
 import { SnackBarEvents, Tabs } from "@/types";
 import Alert from "@mui/material/Alert";
 
+import BulkInventoryAdjustment from "@/components/BulkAdjustment/BulkAdjustment";
 import InventoryAdjustment from "@/components/InventoryAdjustment/InventoryAdjustment";
-import BulkAdjustment from "@/components/BulkAdjustment/BulkAdjustment";
 import SKUBuilder from "@/components/SKUBuilder/SKUBuilder";
 
 export default function HomePage() {
@@ -30,7 +30,7 @@ export default function HomePage() {
         return <InventoryAdjustment setSnack={setSnack} />;
         break;
       case Tabs.BulkAdjustment:
-        return <BulkAdjustment />;
+        return <BulkInventoryAdjustment />;
         break;
       case Tabs.SKUBuilder:
         return <SKUBuilder />;
